@@ -1,24 +1,27 @@
 ## Hi, I'm Hari (Hariharan Nadanasabapathi)
 
-**Software engineer, data.** I build pipelines and backend services for sensitive healthcare data, and I measure whether they work.
+**Data engineer.** I build pipelines that turn messy public and business data into tables people can trust: tested, checked against the source's own numbers, and safe to rerun.
 
 M.S. Computer Science, University at Buffalo (2026)
 
-### Featured work
+### Featured projects
 
-- **[Clinical-Evidence-Api](https://github.com/hariharan-sabapathi/Clinical-Evidence-Api)**: FastAPI over clinical FHIR data with PostgreSQL Row-Level Security, audit logging and 140 tests. [Live demo](https://clinical-evidence-api.onrender.com/docs): request another clinician's patient and the database returns a 403.
-- **[EHR-Data-Integration](https://github.com/hariharan-sabapathi/EHR-Data-Integration-And-Patient-Flow-Analytics)**: FHIR R4 → PySpark → star schema on Snowflake or DuckDB (7,761 encounters), with dbt models for length of stay and readmissions.
-- **[CMS-Hospital-Performance-Platform](https://github.com/hariharan-sabapathi/CMS-Hospital-Performance-Platform)**: ingestion → dbt → FastAPI. Fixed a silent ID bug that dropped hospitals from joins (now 2,451 of 2,455 match); reported a null result honestly (ρ = −0.025, p = 0.40, 1,079 hospitals).
-- **[Real-Time-Subscription-Data-Platform](https://github.com/hariharan-sabapathi/Real-Time-Subscription-Data-Platform)**: Debezium → Kafka → Spark → Delta Lake → dbt on Airflow. Tests and a runbook surfaced 4 real issues; 3 fixed, 1 documented.
-- **[clinical-retrieval](https://github.com/hariharan-sabapathi/clinical-retrieval)**: retrieval benchmark over 7,761 clinical notes; chunking raised Recall@5 from 0.414 to 0.724.
-- **[FilmIQ](https://github.com/hariharan-sabapathi/FilmIQ---A-Movie-Analytics-System)**: PostgreSQL query tuning from 31 ms to under 0.14 ms with `EXPLAIN ANALYZE`.
+**[CMS Hospital Performance Platform](https://github.com/hariharan-sabapathi/CMS-Hospital-Performance-Platform)**: *Which hospitals have the slowest emergency rooms compared with similar hospitals?*<br>
+data.cms.gov → Python → S3 → Snowflake → dbt → Power BI, orchestrated by Airflow. Found that 49% of 3,608 hospitals are slower than similar hospitals, by a median of 25 minutes. Reloads only when CMS publishes new data.
 
-More: [Claims & Denial Analytics](https://github.com/hariharan-sabapathi/Medical-Insurance-Claims-And-Denial-Analytics) · [ClaimX](https://github.com/hariharan-sabapathi/ClaimX) · [Second-Opinion](https://github.com/hariharan-sabapathi/Second-Opinion)
+**[Drug Side Effects Platform](https://github.com/hariharan-sabapathi/Drug-Side-Effects-Platform)**: *Which drugs have the most serious side-effect reports?*<br>
+FDA reports → Python → S3 → PySpark (bronze / silver / gold), orchestrated by Airflow. Processes 1.5 million nested JSON reports, and totals match FDA's own numbers exactly. A full quarter ran out of memory in pandas but takes 50 seconds in Spark.
+
+**[Real-Time Subscription Data Platform](https://github.com/hariharan-sabapathi/Real-Time-Subscription-Data-Platform)**: *How much recurring revenue do we have, and who is churning?*<br>
+PostgreSQL → Debezium → Kafka → S3 → Snowflake → dbt, orchestrated by Airflow. Captures every subscription change as it happens and builds MRR and churn tables.
+
+**[Global Sales Analytics Pipeline](https://github.com/hariharan-sabapathi/Global-Sales-Analytics-Pipeline)**: *How are sales doing across countries, in one currency?*<br>
+Sales files from 3 countries → S3 → Snowflake (Snowpark) → Power BI. Cleans the files, converts every amount to US dollars, and stops if any of 7 data checks fails.
 
 ### Stack
 
-`Python` `SQL` `FastAPI` `PostgreSQL` `PySpark` `Kafka` `Airflow` `dbt` `Snowflake` `DuckDB` `Docker` `GitHub Actions` `AWS` `FHIR`
+`Python` `SQL` `Snowflake` `dbt` `Airflow` `AWS S3` `PySpark` `Kafka` `Debezium` `PostgreSQL` `Parquet` `Docker` `Power BI` `GitHub Actions`
 
-**Open to** Software Engineer, Data Engineer and Healthcare Data Engineer roles · Frisco, TX · open to relocation
+**Open to** Data Engineer, Software Engineer (Data) and Healthcare Data Engineer roles · Based in the US · open to relocate nationwide
 
 [LinkedIn](https://www.linkedin.com/in/hariharan-nadanasabapathi/) · [Portfolio](https://hariharan-sabapathi.github.io/portfolio-website/) · [Email](mailto:hari.sabgee@gmail.com)
