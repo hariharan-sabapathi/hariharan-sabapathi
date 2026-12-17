@@ -9,7 +9,7 @@ M.S. Computer Science, University at Buffalo (2026)
 **[CMS Hospital Performance Platform](https://github.com/hariharan-sabapathi/CMS-Hospital-Performance-Platform)**: *Which hospitals have the slowest emergency rooms compared with similar hospitals?*<br>
 data.cms.gov → Python → S3 → Snowflake → dbt → Power BI, orchestrated by Airflow. Found that 49% of 3,608 hospitals are slower than similar hospitals, by a median of 25 minutes. Reloads only when CMS publishes new data.
 
-**[Drug Side Effects Platform](https://github.com/hariharan-sabapathi/Drug-Side-Effects-Platform)**: *Which drugs have the most serious side-effect reports?*<br>
+**[Drug Side Effect Monitoring Platform](https://github.com/hariharan-sabapathi/Drug-Side-Effect-Monitoring-Platform)**: *Which drugs have the most serious side-effect reports?*<br>
 FDA reports → Python → S3 → PySpark (bronze / silver / gold), orchestrated by Airflow. Processes 1.5 million nested JSON reports, and totals match FDA's own numbers exactly. A full quarter ran out of memory in pandas but takes 50 seconds in Spark.
 
 **[Real-Time Subscription Data Platform](https://github.com/hariharan-sabapathi/Real-Time-Subscription-Data-Platform)**: *How much recurring revenue do we have, and who is churning?*<br>
